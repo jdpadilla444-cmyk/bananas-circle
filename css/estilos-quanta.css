@@ -397,3 +397,7 @@ html { overflow-x: clip; }
 /* El pie es oscuro: mientras el código no lo llena, queda vacío a media pantalla
    y se ve como un destello negro al abrir la página. Se oculta hasta tener contenido. */
 .pie:empty { display: none; }
+
+/* Celular y tableta: el círculo va debajo del texto y el margen inferior heredado
+   (pensado para la curva de la caverna) dejaba un hueco grande antes de «¿Es para ti?». */
+@media (max-width: 61.99rem) { .portada__interior { padding-bottom: 2.5rem; } }

@@ -117,18 +117,18 @@ Para actualizarlo, vuelve a subir los archivos que cambiaste; normalmente solo `
 |---|---|---|---|
 | — | Ninguno | Todos los marcadores están resueltos. Si añades uno nuevo con la forma `[FALTA: …]`, aparecerá resaltado en amarillo. | — |
 
-### Decisiones pendientes (sin marcador visible; tienen interruptor)
+### Decisiones (sin marcador visible; algunas tienen interruptor)
 
 | Decisión | Valor actual | Dónde se cambia |
 |---|---|---|
-| Mostrar Wise Banana Bot ya, como «En desarrollo» | se muestra | `enObras.mostrarBot` |
-| Mostrar Bananas Family ya, como «En construcción» | se muestra | `enObras.mostrarFamily` (si ocultas los dos, desaparecen la sección y su entrada del menú) |
+| Mostrar Wise Banana Bot ya, como «En desarrollo» | se muestra (confirmado el 13/12/2026) | `enObras.mostrarBot` |
+| Mostrar Bananas Family ya, como «En construcción» | se muestra (confirmado el 13/12/2026) | `enObras.mostrarFamily` (si ocultas los dos, desaparecen la sección y su entrada del menú) |
 | Nombrar las 7 facultades o solo las cifras | se nombran (en un desplegable) | `enObras.bot.mostrarFacultades` |
-| Logo: confirmar que es la versión final | se usa `Icono Bananas Circle.png` | sustituye `assets/img/icono-320.png` y `icono-64.png` |
+| Logo | definitivo (confirmado el 13/12/2026): `Icono Bananas Circle.png` | si algún día cambia, hay que rehacer `assets/img/icono-*.png` y `vista-previa.png` |
 | Widget de Discord con miembros conectados | no incluido (carga contenido de terceros) | pídelo si lo quieres |
-| Historia del nombre «Bananas» | no se menciona | se añade si existe |
+| Historia del nombre «Bananas» | se explica en «El origen» (Urabá y su industria bananera) | `origen.parrafos` |
 | Capturas del servidor | no hay | sin nombres ni avatares de miembros |
-| Imagen para redes sociales (`og:image`) | no hay: necesita la dirección final del sitio | en `index.html`, cuando exista el dominio |
+| Imagen para redes sociales (`og:image`) | hecha: `assets/img/vista-previa.png` | en `index.html` |
 
 ## Qué se comprobó
 
