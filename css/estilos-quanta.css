@@ -393,3 +393,7 @@ html { overflow-x: clip; }
 @media (min-width: 64rem) { .pie__datos { grid-template-columns: repeat(5, auto); justify-content: space-between; } }
 .pie__redes { list-style: none; margin: 0; padding: 0; }
 .pie__redes li + li { margin-top: 0.3rem; }
+
+/* El pie es oscuro: mientras el código no lo llena, queda vacío a media pantalla
+   y se ve como un destello negro al abrir la página. Se oculta hasta tener contenido. */
+.pie:empty { display: none; }
