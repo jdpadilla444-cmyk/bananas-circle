@@ -1,0 +1,55 @@
+/* ============================================================
+   MODO OSCURO del estilo «Revista».
+   Se activa con el interruptor «Modo oscuro» del menú (botón de tres
+   líneas). La página siempre abre en claro. Solo cambia los colores:
+   la tinta pasa a ser clara y el papel, casi negro.
+   ============================================================ */
+
+html[data-tema="oscuro"] {
+  --q-tinta: #ECE7DF;
+  --q-hoja: #131211;
+  --q-gris2: #C4BEB4;
+  --q-gris3: #A8A297;
+  --q-filete: #36322E;
+  --q-suave: #1C1A18;
+  --q-chip: #2A2724;
+  --q-anillo: #4A4642;
+  --q-barra: #7D776F;
+  --q-apagado: #5E5953;
+  --q-ac: #F2C12E;            /* sobre fondo oscuro, el amarillo banana sí se lee como texto */
+  color-scheme: dark;
+}
+html[data-tema="oscuro"] .noche,
+html[data-tema="oscuro"] .papel,
+html[data-tema="oscuro"] .frase { color-scheme: dark; }
+
+/* El pie: un punto más oscuro que la página y separado por un filete */
+html[data-tema="oscuro"] .pie { --fondo: #0B0A09; border-top: 1px solid var(--q-filete); }
+
+/* Subrayado amarillo de la portada, algo más tenue para que el texto claro se lea */
+html[data-tema="oscuro"] .portada__pregunta em {
+  background: linear-gradient(transparent 62%, rgba(242, 193, 46, 0.38) 62%, rgba(242, 193, 46, 0.38) 92%, transparent 92%);
+}
+
+/* El círculo de la portada */
+html[data-tema="oscuro"] .circulo .halo { stroke: rgba(242, 193, 46, 0.5); }
+html[data-tema="oscuro"] .circulo .escenario { stroke: rgba(242, 193, 46, 0.35); }
+
+/* Lo que va sobre amarillo sigue en tinta oscura */
+html[data-tema="oscuro"] .faq__item[open] summary::after { color: #1A1A1A; border-color: var(--banana); }
+
+/* Las ilustraciones de línea negra necesitan un fondo claro para que se vean
+   los brazos, las piernas y el birrete: la banana del centro queda «iluminada»
+   en el escenario y las del sí y el no, sobre un círculo crema. */
+html[data-tema="oscuro"] .circulo .escenario { fill: #F6EEDB; stroke: rgba(242, 193, 46, 0.6); }
+html[data-tema="oscuro"] .prueba__mono {
+  box-sizing: content-box;
+  width: 78px;
+  height: 108px;
+  padding: 8px 14px;
+  border-radius: 50%;
+  background: #F6EEDB;
+}
+@media (max-width: 47.99rem) {
+  html[data-tema="oscuro"] .prueba__mono { width: 58px; height: 80px; padding: 6px 10px; }
+}

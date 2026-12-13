@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bananas Circle · filosofía, debate e intercambio de conocimiento</title>
+  <meta name="description" content="Servidor de Discord en español dedicado a la filosofía, el debate y el intercambio de conocimiento. Encuentros quincenales, un foro de debate asincrónico y un feed de once fuentes.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:title" content="Bananas Circle">
+  <meta property="og:description" content="Formar una comunidad activa en el intercambio de conocimiento, donde cada participante se transforma mediante la reflexión.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/img/icono-64.png">
+  <link rel="preload" href="assets/fuentes/fraunces-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/estilos-quanta.css">
+  <link rel="stylesheet" href="css/estilos-oscuro.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#inicio" aria-label="Bananas Circle, volver al inicio">
+      <img src="assets/img/icono-64.png" alt="" width="34" height="34">
+      <span>Bananas Circle</span>
+    </a>
+    <nav aria-label="Secciones">
+      <ul>
+        <li><a href="#origen">El origen</a></li>
+        <li><a href="#ciclo">El ciclo</a></li>
+        <li><a href="#temas">Temas</a></li>
+        <li><a href="#reglas">Las reglas</a></li>
+      </ul>
+    </nav>
+    <span id="cabecera-entrar"></span>
+    <button class="menu-boton" id="menu-boton" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Menú" title="Menú" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+  <div class="menu-panel" id="menu-panel" hidden></div>
+
+  <main id="contenido" tabindex="-1">
+    <!-- Página principal: de la noche (oscuro) al papel (crema) -->
+    <section id="inicio" class="portada principal" aria-labelledby="titulo-portada"></section>
+    <section id="para-ti" class="seccion noche principal" aria-labelledby="titulo-para-ti"></section>
+
+    <!-- Vistas: ocultas hasta que se abre su enlace (#temas, #reglas, #fuentes, #en-obras) -->
+    <section id="origen" class="seccion noche vista" aria-labelledby="titulo-origen" hidden></section>
+    <section id="preguntas" class="seccion papel vista" aria-labelledby="titulo-preguntas" hidden></section>
+    <section id="recorrido" class="seccion noche vista" aria-labelledby="titulo-recorrido" hidden></section>
+    <section id="ciclo" class="seccion noche vista" aria-labelledby="titulo-ciclo" hidden></section>
+    <section id="temas" class="seccion papel vista" aria-labelledby="titulo-temas" hidden></section>
+    <section id="reglas" class="seccion papel vista" aria-labelledby="titulo-reglas" hidden></section>
+    <section id="herramientas" class="seccion papel vista" aria-labelledby="titulo-herramientas" hidden></section>
+    <section id="fuentes" class="seccion papel vista" aria-labelledby="titulo-fuentes" hidden></section>
+    <section id="en-obras" class="seccion noche vista" aria-labelledby="titulo-en-obras" hidden></section>
+
+    <noscript>
+      <div class="sin-js">
+        <h1>Bananas Circle</h1>
+        <p>Servidor de Discord en español dedicado a la filosofía, el debate y el intercambio de conocimiento.</p>
+        <p>Esta página necesita JavaScript para mostrar su contenido. Si lo tienes desactivado, puedes activarlo y recargar.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <script src="datos/contenido.js"></script>
+  <script src="js/pintar.js"></script>
+</body>
+</html>
