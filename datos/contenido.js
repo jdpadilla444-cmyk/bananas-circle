@@ -135,7 +135,7 @@ window.BANANAS = {
     lista: [
       { p: "¿Cuesta algo?", r: "No. Entrar y participar es gratis." },
       { p: "¿Cómo se entra?", r: "Con el enlace de invitación del botón «Pedir entrada». No es una puerta abierta: la administración revisa cada solicitud y decide quién entra." },
-      { p: "¿Hay edad mínima?", r: "No." },
+      { p: "¿Hay edad mínima?", r: "El servidor no fija una edad propia, pero Discord sí: para tener cuenta necesitas al menos 13 años, o la edad mínima que exija la ley de tu país si es mayor. Si eres menor de edad, Discord pide además que tu madre, tu padre o tu tutor acepten sus términos.", enlace: { texto: "Términos de Discord", url: "https://discord.com/terms" } },
       { p: "¿Tengo que usar mi nombre real?", r: "Sí. Tu apodo en el servidor debe ser tu primer nombre y tu apellido, o tu primer nombre, la inicial del segundo y tu apellido. Es para formalizar el espacio.", enlace: { texto: "Ver las reglas", destino: "#reglas" } },
       { p: "¿Cada cuánto hay encuentros?", r: "Cada quince días. La primera semana se proponen y se votan los temas; la segunda es para prepararse, y el encuentro es el sábado o el domingo de esa segunda semana.", enlace: { texto: "Ver el ciclo", destino: "#ciclo" } },
       { p: "¿Puedo ir solo a escuchar?", r: "Sí. En el Círculo de Sabios puedes estar en la audiencia sin hablar. El micrófono solo hace falta para intervenir: quien quiere hablar levanta la mano, y su micrófono debe estar sin ruido de fondo." },

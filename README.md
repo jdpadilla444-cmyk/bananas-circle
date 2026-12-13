@@ -12,7 +12,7 @@ css/estilos.css          Diseño base: retícula, tipografías y espaciado.
 css/estilos-quanta.css   Estilo «Revista» (blanco y negro), encima del base.
 assets/img/              Ícono del servidor (original de 1024 px y copias de 320 y 64 px) y vista-previa.png (1200 × 630), la imagen que aparece al compartir el enlace. Usa la pregunta de la portada: si cambias esa pregunta o el logo, pídeme que la rehaga.
 assets/img/temas/        Imágenes de los temas (generadas con IA), en 720 y 1344 px.
-assets/fuentes/          Fraunces (títulos), Figtree (interfaz) y Source Serif 4 (textos largos), alojadas aquí (licencia SIL OFL).
+assets/fuentes/          Fraunces (títulos), Figtree (interfaz) y Source Serif 4 (textos largos), alojadas aquí (licencia SIL OFL; el texto de la licencia y los autores están en assets/fuentes/OFL.txt, que debe acompañar siempre a las fuentes).
 css/estilos-oscuro.css   Modo oscuro (se activa desde el menú).
 respaldo/                Estilos anteriores: «El ensayo» (claro) y «Noche banana» (oscuro). Solo en este ordenador: no se publica (ver .gitignore).
 .nojekyll                Le indica a GitHub Pages que sirva los archivos tal cual.

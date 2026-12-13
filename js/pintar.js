@@ -275,7 +275,10 @@
   if (PF) {
     html = cab("preguntas", null, PF.etiqueta, PF.titulo, PF.entradilla);
     html += '<div class="faq">' + PF.lista.map(function (q) {
-      var enlace = q.enlace && !(q.enlace.destino === "#en-obras" && !(D.enObras.mostrarBot || D.enObras.mostrarFamily))
+      var enlace = !q.enlace ? ""
+        : q.enlace.url
+        ? " " + enlaceExterno(q.enlace.url, t(q.enlace.texto) + ' <span aria-hidden="true">↗</span>', "enlace-flecha")
+        : !(q.enlace.destino === "#en-obras" && !(D.enObras.mostrarBot || D.enObras.mostrarFamily))
         ? ' <a class="enlace-flecha" href="' + esc(q.enlace.destino) + '">' + t(q.enlace.texto) + ' <span aria-hidden="true">→</span></a>'
         : "";
       return '<details class="faq__item"><summary>' + t(q.p) + "</summary>" +
