@@ -401,3 +401,9 @@ html { overflow-x: clip; }
 /* Celular y tableta: el círculo va debajo del texto y el margen inferior heredado
    (pensado para la curva de la caverna) dejaba un hueco grande antes de «¿Es para ti?». */
 @media (max-width: 61.99rem) { .portada__interior { padding-bottom: 2.5rem; } }
+
+/* Pie: los nombres (texto) y los enlaces se veían como dos estilos distintos
+   (blanco normal frente a amarillo seminegrita). Todos los datos van ahora
+   en blanco y peso normal; los enlaces se distinguen por el subrayado amarillo. */
+.pie__datos a { color: var(--tx); font-weight: 400; text-decoration-color: var(--banana); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.pie__datos a:hover, .pie__datos a:focus-visible { color: var(--banana); }
