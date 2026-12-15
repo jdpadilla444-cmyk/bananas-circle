@@ -405,5 +405,5 @@ html { overflow-x: clip; }
 /* Pie: los nombres (texto) y los enlaces se veían como dos estilos distintos
    (blanco normal frente a amarillo seminegrita). Todos los datos van ahora
    en blanco y peso normal; los enlaces se distinguen por el subrayado amarillo. */
-.pie__datos a { color: var(--tx); font-weight: 400; text-decoration-color: var(--banana); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.pie__datos a { color: var(--tx); font-weight: 400; text-decoration-color: var(--banana); text-decoration-thickness: 2px; text-underline-offset: 0.34em; text-decoration-skip-ink: none; }
 .pie__datos a:hover, .pie__datos a:focus-visible { color: var(--banana); }
